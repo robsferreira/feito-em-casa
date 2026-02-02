@@ -1,5 +1,7 @@
 # 🍲 Feito em Casa - Landing Page Mobile First
 
+> **Status do Projeto:** 🚀 Finalizado e Hospedado
+
 Este é um projeto de Landing Page moderna e de alta conversão desenvolvida para o cliente **Feito em Casa**, especializado em marmitas caseiras refrigeradas. O foco principal foi criar uma experiência otimizada para dispositivos móveis (**Mobile First**), facilitando o agendamento de kits semanais via WhatsApp.
 
 ---
